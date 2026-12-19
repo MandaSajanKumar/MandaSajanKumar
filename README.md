@@ -6,7 +6,7 @@ I've worked with healthcare data from three directions: medical coding (ICD-10, 
 
 **What I work with:** SQL · Excel · Tableau · Power BI · Epic HIM/ROI · EHR testing and go-live readiness · Agile/Scrum
 
-**Where I'm headed:** healthcare AI. Over the next year I'm learning Python, machine learning and how LLMs are applied in healthcare, and I'll share that work here.
+**Where I'm headed:** healthcare AI. Over the next year I plan to learn Python, machine learning and how LLMs are applied in healthcare, and I'll share that work here.
 
 ### Projects
 
