@@ -11,6 +11,7 @@ I've worked with healthcare data from three directions: medical coding (ICD-10, 
 ### Projects
 
 - [EHR Go-Live Job Aids: Porch Light Health Capstone](https://github.com/MandaSajanKumar/plh-ehr-golive-job-aids): tested front-desk job aids for a Salesforce-based EHR go-live, with SQL analysis of 17 test runs
+- [Health Informatics Coursework](https://github.com/MandaSajanKumar/health-informatics-coursework): graduate case studies, an Epic implementation plan and a health data exchange (HL7/FHIR) design
 - [Job Aid Test Results dashboard (Tableau Public)](https://public.tableau.com/app/profile/sajan.kumar.manda/viz/TestResults-Dashboard/TestResults)
 
 ### Contact
